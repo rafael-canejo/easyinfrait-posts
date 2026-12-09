@@ -1,0 +1,15 @@
+{
+  "handle": "easyinfrait",
+  "slides": [
+    {"type":"cover","eyebrow":"LINUX","title":"Load average *não é porcentagem*","subtitle":"O número que todo mundo olha e quase ninguém sabe ler."},
+    {"type":"point","eyebrow":"O QUE É","number":"1","title":"É o tamanho da *fila*","text":"Média de processos **usando ou esperando** a CPU. No Linux, entra também quem espera por **disco**.","exampleLabel":"$ uptime","example":"load average: 8.42, 6.10, 3.95\n               1min  5min  15min"},
+    {"type":"point","eyebrow":"A TENDÊNCIA","number":"2","title":"Compare os *três números*","text":"1 min maior que 15 min: a carga está **subindo**. Menor: está **caindo**.","example":"8.42 > 3.95  → carga subindo\n1.20 < 5.80  → carga caindo"},
+    {"type":"list","eyebrow":"A REGRA PRÁTICA","title":"Divida pelo número de *núcleos*","items":[
+      {"title":"Abaixo de 1 por núcleo","text":"Sobra capacidade."},
+      {"title":"Perto de 1 por núcleo","text":"No limite."},
+      {"title":"Acima de 1 por núcleo","text":"Tem processo na fila esperando a vez."}],
+     "chipsLabel":"COMANDOS","chips":["uptime","nproc","top"]},
+    {"type":"point","eyebrow":"A PEGADINHA","number":"!","title":"Load alto com CPU *ociosa*","text":"O gargalo provavelmente é **disco**. Antes de pedir mais vCPU, olhe o I/O wait.","example":"%Cpu(s): 4.1 us, 2.0 sy, 51.3 id, [[42.6 wa]]\n→ o problema é o disco, não a CPU"},
+    {"type":"cta","eyebrow":"RESUMO","title":"Load average é *fila*, não uso de CPU.","text":"Salve para o próximo troubleshooting e marque quem já escalou servidor à toa.","button":"Siga @easyinfrait"}
+  ]
+}

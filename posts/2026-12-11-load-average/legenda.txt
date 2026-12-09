@@ -1,0 +1,14 @@
+"Load average 8? Tranquilo, é só 8%." Não é bem assim. 😅
+
+Load average não é porcentagem de CPU. É o tamanho da fila: quantos processos estão usando a CPU ou esperando por ela. No Linux, entram também os que estão esperando por disco.
+
+A regra prática é dividir o load pelo número de núcleos (nproc):
+🔹 abaixo de 1: sobra capacidade
+🔹 perto de 1: no limite
+🔹 acima de 1: tem processo na fila
+
+E a pegadinha: load alto com CPU ociosa quase sempre é gargalo de disco. Olhe o I/O wait antes de pedir mais vCPU.
+
+Você já viu alguém escalar um servidor por causa de load alto e o problema continuar igual? 👇
+
+#Linux #Infraestrutura #TI #SysAdmin #DevOps #SRE #Troubleshooting

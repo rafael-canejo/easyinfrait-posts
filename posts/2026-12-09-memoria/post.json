@@ -1,0 +1,15 @@
+{
+  "handle": "easyinfrait",
+  "slides": [
+    {"type":"cover","eyebrow":"LINUX","title":"Memória 95% usada? *Calma.*","subtitle":"Por que RAM \"cheia\" quase nunca é problema no Linux."},
+    {"type":"point","eyebrow":"O QUE ACONTECE","number":"1","title":"Memória livre é memória *desperdiçada*","text":"O kernel usa a RAM ociosa como **cache de disco**. A próxima leitura sai da memória, muito mais rápida.","example":"Leitura do disco:  ~ms\nLeitura do cache:  ~ns"},
+    {"type":"point","eyebrow":"COMO LER","number":"2","title":"Olhe a coluna *available*","text":"A coluna **free** assusta, mas quem importa é a **available**: o que as aplicações ainda podem usar.","exampleLabel":"$ free -h","example":"      total  used  [[free]]  buff/cache  available\nMem:   31Gi  6,2Gi [[0,8Gi]]     24Gi       24Gi"},
+    {"type":"list","eyebrow":"SINAIS DE ALERTA","title":"Quando se preocupar *de verdade*","items":[
+      {"title":"Available baixa e caindo","text":"É ela que mostra a memória realmente disponível."},
+      {"title":"Swap entrando e saindo","text":"Colunas si e so do vmstat com valores constantes."},
+      {"title":"OOM killer nos logs","text":"O kernel matou processos por falta de memória."}],
+     "chipsLabel":"COMANDOS","chips":["free -h","vmstat 1","dmesg | grep -i oom"]},
+    {"type":"point","eyebrow":"NÃO FAÇA","number":"!","title":"Limpar o cache *não ajuda*","text":"Você joga fora o cache, o disco trabalha mais e o servidor fica **mais lento** até o cache encher de novo.","example":"*/30 * * * * [[echo 3 > /proc/sys/vm/drop_caches]]"},
+    {"type":"cta","eyebrow":"RESUMO","title":"RAM cheia de cache é RAM *bem aproveitada.*","text":"Salve este post e mande para quem ainda abre chamado por alerta de memória.","button":"Siga @easyinfrait"}
+  ]
+}

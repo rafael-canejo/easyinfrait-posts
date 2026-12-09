@@ -1,0 +1,16 @@
+Chegou o alerta: "RAM do servidor em 95%". Antes de pedir mais memória, olhe a coluna certa. 👀
+
+No Linux, memória livre é memória desperdiçada. O kernel usa a RAM ociosa como cache de disco e devolve esse espaço na hora em que uma aplicação precisa.
+
+Por isso, no free -h, quem importa é a coluna available, e não a free.
+
+Preocupe-se de verdade quando:
+🔹 a available estiver baixa e caindo
+🔹 o swap estiver entrando e saindo o tempo todo
+🔹 aparecer OOM killer nos logs
+
+E não crie cron para limpar o cache. Isso só deixa o servidor mais lento.
+
+Quantas vezes você já recebeu um alerta de memória que, no fim, era só cache? 👇
+
+#Linux #Infraestrutura #TI #SysAdmin #DevOps #Monitoramento #Troubleshooting
