@@ -1,0 +1,15 @@
+{
+  "handle": "easyinfrait",
+  "slides": [
+    {"type":"cover","eyebrow":"DNS","title":"Propagação de DNS *não existe*","subtitle":"Pelo menos não do jeito que todo mundo imagina. Quem manda é o TTL."},
+    {"type":"point","eyebrow":"O QUE ACONTECE","number":"1","title":"É *cache*, não propagação","text":"Ninguém \"espalha\" sua mudança pela internet. Cada resolvedor guarda a resposta antiga **até o TTL vencer** e só então pergunta de novo.","exampleLabel":"$ dig +noall +answer empresa.com.br","example":"empresa.com.br.  3600  IN  A  203.0.113.10\n                 └ TTL em segundos (1 hora)"},
+    {"type":"point","eyebrow":"O TTL","number":"2","title":"O TTL diz *quanto tempo* esperar","text":"TTL de 3600 = até **1 hora** com o IP antigo. TTL de 86400 = até **1 dia**.","example":"300    → até 5 minutos\n3600   → até 1 hora\n86400  → até 24 horas"},
+    {"type":"list","eyebrow":"NA PRÁTICA","title":"Como trocar um IP *sem dor*","items":[
+      {"title":"Antes: baixe o TTL","text":"Ex.: para 300, com pelo menos um TTL antigo de antecedência."},
+      {"title":"Faça a troca","text":"Os caches vencem em minutos."},
+      {"title":"Depois: suba o TTL","text":"Volte para 3600 ou mais quando estiver estável."}],
+     "chipsLabel":"COMANDOS","chips":["dig","nslookup","dig @8.8.8.8"]},
+    {"type":"point","eyebrow":"A PEGADINHA","number":"!","title":"Baixar o TTL *na hora* não adianta","text":"Quem já guardou o registro com TTL de 1 dia vai **segurar o valor antigo** até ele vencer.","example":"09:00  TTL 86400 → em cache até amanhã\n10:00  muda TTL para 300 e troca o IP\n→ [[resolvedores ainda no IP antigo]]"},
+    {"type":"cta","eyebrow":"RESUMO","title":"DNS não propaga. *O cache expira.*","text":"Planeje o TTL antes da migração. Salve para a próxima janela de mudança.","button":"Siga @easyinfrait"}
+  ]
+}

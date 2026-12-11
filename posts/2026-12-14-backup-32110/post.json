@@ -1,0 +1,14 @@
+{
+  "handle": "easyinfrait",
+  "slides": [
+    {"type":"cover","eyebrow":"BACKUP","title":"3-2-1-1-0: *a regra* que salva empresa","subtitle":"Todo mundo fala em 3-2-1. Os dois últimos números são os que fazem falta no dia do ransomware."},
+    {"type":"list","eyebrow":"A BASE: 3-2-1","title":"O clássico *ainda vale*","items":[
+      {"title":"3 cópias dos dados","text":"A produção e mais dois backups."},
+      {"title":"2 mídias diferentes","text":"Ex.: storage local e nuvem ou fita."},
+      {"title":"1 cópia fora do local","text":"Incêndio ou roubo não levam tudo junto."}]},
+    {"type":"point","eyebrow":"O PRIMEIRO 1 EXTRA","number":"1","title":"Uma cópia *offline ou imutável*","text":"Ransomware procura os backups e criptografa tudo que alcança. Uma cópia **desconectada** ou **imutável** não dá para apagar nem alterar.","example":"fita fora da biblioteca\nbucket com object lock\nrepositório imutável (hardened)"},
+    {"type":"point","eyebrow":"O ZERO","number":"0","title":"Zero erros *no restore*","text":"Backup que nunca foi restaurado é só uma hipótese. Teste a restauração de verdade, com frequência.","exampleLabel":"job de backup","example":"Status: Success ✔\nRestore testado: [[nunca]]\n→ você não sabe se tem backup"},
+    {"type":"point","eyebrow":"A PEGADINHA","number":"!","title":"RAID e sync *não são backup*","text":"Eles copiam o erro na hora: arquivo apagado ou criptografado **some dos dois lados**.","example":"rm -rf /dados/financeiro\n→ RAID 1: apagado nos 2 discos\n→ OneDrive: apagado na nuvem também"},
+    {"type":"cta","eyebrow":"RESUMO","title":"3 cópias, 2 mídias, 1 fora, 1 offline, *0 erros*.","text":"Salve e mande para quem diz que o backup \"tá rodando\".","button":"Siga @easyinfrait"}
+  ]
+}

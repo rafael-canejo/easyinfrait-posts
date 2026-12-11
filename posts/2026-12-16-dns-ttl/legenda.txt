@@ -1,0 +1,14 @@
+"Mudei o DNS, agora é esperar propagar até 48 horas." Não é bem assim. 🌐
+
+Não existe um processo que espalha sua mudança pela internet. O que existe é cache: cada resolvedor guarda a resposta pelo tempo do TTL e só pergunta de novo quando ele vence.
+
+Por isso, numa migração:
+🔹 baixe o TTL (ex.: 300) com antecedência, pelo menos o tempo do TTL antigo
+🔹 faça a troca
+🔹 suba o TTL de novo depois que estiver estável
+
+Baixar o TTL no mesmo minuto da troca não adianta: quem já guardou o valor antigo vai segurá-lo até vencer.
+
+Qual foi a migração de DNS que mais te deu dor de cabeça? 👇
+
+#DNS #Infraestrutura #TI #SysAdmin #DevOps #Redes #Troubleshooting

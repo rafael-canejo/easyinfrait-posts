@@ -1,0 +1,14 @@
+{
+  "handle": "easyinfrait",
+  "slides": [
+    {"type":"cover","eyebrow":"DISPONIBILIDADE","title":"Quanto vale *cada 9* do SLA","subtitle":"99,9% parece quase 100%. Até você converter em horas fora do ar."},
+    {"type":"point","eyebrow":"A CONTA","number":"1","title":"Transforme % em *tempo parado*","text":"Indisponibilidade permitida **por ano**:","example":"99%      → 3 dias e 15 horas\n99,9%    → 8 horas e 45 minutos\n99,99%   → 52 minutos\n99,999%  → 5 minutos"},
+    {"type":"point","eyebrow":"POR MÊS","number":"2","title":"No mês, a margem é *pequena*","text":"Uma janela de manutenção mal planejada já estoura o SLA.","example":"99,9%    → ~43 minutos por mês\n99,99%   → ~4 minutos por mês"},
+    {"type":"point","eyebrow":"A PEGADINHA","number":"!","title":"Dependências *se multiplicam*","text":"Se o sistema precisa de tudo funcionando, a disponibilidade total é o **produto** de cada parte.","example":"app 99,9% × banco 99,9% × rede 99,9%\n= [[99,7%]] → ~26 horas por ano"},
+    {"type":"list","eyebrow":"ANTES DE PROMETER","title":"Pergunte *sempre*","items":[
+      {"title":"Manutenção programada conta?","text":"Muitos contratos excluem."},
+      {"title":"Qual a janela de medição?","text":"Mensal ou anual muda tudo."},
+      {"title":"O que é \"fora do ar\"?","text":"Lento conta? Erro parcial conta?"}]},
+    {"type":"cta","eyebrow":"RESUMO","title":"Cada 9 a mais custa *muito mais caro*.","text":"Salve a tabela e mande para quem promete 99,99% sem redundância.","button":"Siga @easyinfrait"}
+  ]
+}

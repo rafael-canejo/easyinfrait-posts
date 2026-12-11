@@ -1,0 +1,15 @@
+99,9% de disponibilidade parece quase perfeito. Até você converter em horas. ⏱️
+
+Indisponibilidade permitida por ano:
+🔹 99%: 3 dias e 15 horas
+🔹 99,9%: 8 horas e 45 minutos
+🔹 99,99%: 52 minutos
+🔹 99,999%: 5 minutos
+
+E a pegadinha: se o sistema depende de app, banco e rede, as disponibilidades se multiplicam. Três peças de 99,9% dão cerca de 99,7%, ou umas 26 horas fora do ar por ano.
+
+Antes de prometer um SLA, pergunte: manutenção conta? A medição é mensal ou anual? Lentidão conta como indisponível?
+
+Qual SLA você já viu prometido sem a infraestrutura para entregar? 👇
+
+#SLA #Infraestrutura #TI #SysAdmin #DevOps #SRE #AltaDisponibilidade

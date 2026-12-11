@@ -1,0 +1,12 @@
+"Relaxa, o backup roda todo dia." Roda. Mas você já tentou restaurar? 👀
+
+A regra 3-2-1 continua valendo: 3 cópias, 2 mídias diferentes, 1 fora do local. Só que o ransomware mudou o jogo, e ela ganhou mais dois números:
+
+🔹 1 cópia offline ou imutável: o ataque procura os backups primeiro, e essa cópia ele não consegue apagar
+🔹 0 erros no restore: backup que nunca foi restaurado é só uma hipótese
+
+E lembre: RAID e sincronização não são backup. Eles copiam o erro (ou a criptografia) na hora.
+
+Na sua empresa, quando foi o último teste de restauração de verdade? 👇
+
+#Backup #Infraestrutura #TI #SysAdmin #DevOps #Ransomware #SegurancaDaInformacao
